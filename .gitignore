@@ -1,0 +1,14 @@
+# Node dependencies
+node_modules/
+dist/
+.angular/
+
+# Visual Studio / VS Code hidden folders
+.vs/
+.vscode/
+*.suo
+*.user
+*.vsidx
+
+# Local environment files
+.env
